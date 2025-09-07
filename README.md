@@ -41,7 +41,7 @@
 
 #### 卑微的小标题
 
-这个脚本只有一个人在修改\~如果喜欢的话还请留个 Star 哦\~   
+这个脚本只有一个人在修改~如果喜欢的话还请留个 Star 哦~   
 - 如有 bug 等问题请在这发[议题反馈](https://github.com/hmjz100/123panYouthMember/issues)
 
 # 功能
@@ -76,3 +76,11 @@ endtime: 253402185600,
 // 以下的常规项目（就是以//开头注释的项目）均为独立功能，不受总开关控制
 debug: 0, // 显示本脚本的调试信息到 JavaScript 控制台中，建议 0，另外，1 显示所有，2 仅显示基本，3 仅显示修改其他 Header
 ```
+
+## 文档
+
+- 文档首页：[`docs/index.md`](docs/index.md)
+- 配置项详解：[`docs/configuration.md`](docs/configuration.md)
+- API/行为参考：[`docs/reference.md`](docs/reference.md)
+- 使用示例：[`docs/examples.md`](docs/examples.md)
+- 常见问题：[`docs/faq.md`](docs/faq.md)
